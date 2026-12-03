@@ -1,0 +1,29 @@
+check,column,raw_value,cleaned_value,notes
+Total rows,All,5120,5000,Number of records before and after cleaning.
+Total columns,All,11,11,Number of fields before and after cleaning.
+Exact duplicate rows,All,120,0,Exact duplicate records should be removed.
+Duplicate order IDs,order_id,120,0,Repeated order IDs are counted as duplicate occurrences.
+Invalid quantity values (<= 0),quantity,5,0,Quantity must be greater than zero; invalid values are set to missing.
+Invalid rating values (outside 1–5),rating,14,0,Only non-missing ratings outside the 1–5 scale are counted as invalid.
+Missing values,order_id,0,0,"Missing values are reported, not automatically filled."
+Missing values,order_date,0,0,"Missing values are reported, not automatically filled."
+Missing values,customer_id,38,38,"Missing values are reported, not automatically filled."
+Missing values,city,0,0,"Missing values are reported, not automatically filled."
+Missing values,category,0,0,"Missing values are reported, not automatically filled."
+Missing values,quantity,0,5,"Missing values are reported, not automatically filled."
+Missing values,unit_price,3,9,"Missing values are reported, not automatically filled."
+Missing values,payment,0,0,"Missing values are reported, not automatically filled."
+Missing values,delivery_days,205,200,"Missing values are reported, not automatically filled."
+Missing values,rating,763,755,"Missing values are reported, not automatically filled."
+Missing values,is_returned,0,0,"Missing values are reported, not automatically filled."
+Data type,order_id,int64,int64,Compare source and cleaned data types.
+Data type,order_date,str,str,Compare source and cleaned data types.
+Data type,customer_id,str,str,Compare source and cleaned data types.
+Data type,city,str,str,Compare source and cleaned data types.
+Data type,category,str,str,Compare source and cleaned data types.
+Data type,quantity,int64,float64,Compare source and cleaned data types.
+Data type,unit_price,str,float64,Compare source and cleaned data types.
+Data type,payment,str,str,Compare source and cleaned data types.
+Data type,delivery_days,float64,float64,Compare source and cleaned data types.
+Data type,rating,float64,float64,Compare source and cleaned data types.
+Data type,is_returned,bool,bool,Compare source and cleaned data types.

@@ -1,0 +1,46 @@
+ORDERS DATASET — DATA QUALITY REPORT
+==========================================
+
+DATASET SIZE
+Raw rows: 5120
+Cleaned rows: 5000
+Raw columns: 11
+Cleaned columns: 11
+
+DUPLICATE CHECK
+Exact duplicate rows in raw data: 120
+Exact duplicate rows in cleaned data: 0
+Reduction in exact duplicate rows: 120
+Duplicate order ID occurrences in raw data: 120
+Duplicate order ID occurrences in cleaned data: 0
+
+MISSING VALUES
+Missing cells in raw data: 1009
+Missing cells in cleaned data: 1007
+
+MISSING VALUES BY COLUMN (RAW -> CLEANED)
+order_id: 0 -> 0
+order_date: 0 -> 0
+customer_id: 38 -> 38
+city: 0 -> 0
+category: 0 -> 0
+quantity: 0 -> 5
+unit_price: 3 -> 9
+payment: 0 -> 0
+delivery_days: 205 -> 200
+rating: 763 -> 755
+is_returned: 0 -> 0
+
+INVALID VALUE CHECKS
+Invalid quantity values in raw data (<= 0): 5
+Invalid quantity values in cleaned data (<= 0): 0
+Invalid non-missing ratings in raw data (outside 1–5): 14
+Invalid non-missing ratings in cleaned data (outside 1–5): 0
+
+DATE RANGE (CLEANED)
+Start: 2026-01-01 00:00:00
+End: 2026-06-30 00:00:00
+
+NOTE
+Missing values are documented and intentionally left missing where no reliable replacement was available.
+This report reads the raw and cleaned files; it does not modify either dataset.

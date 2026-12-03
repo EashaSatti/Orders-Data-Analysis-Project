@@ -1,0 +1,15 @@
+ORDERS DATASET — KEY FINDINGS
+====================================
+
+1. Electronics generated the highest total sales: Rs 15,066,070.
+2. Cash on delivery was the most frequently used payment method: 2,721 orders (54.4% of all cleaned orders).
+3. March 2026 had the highest monthly sales: Rs 10,164,000.
+
+SUPPORTING METRICS
+Cleaned order rows: 5,000
+Rows included in sales calculations: 4,986
+Rows excluded from sales calculations due to missing quantity or unit_price: 14
+Total calculated sales (valid rows only): Rs 36,044,790
+
+INTERPRETATION NOTE
+Sales is calculated as quantity multiplied by unit_price. Records with missing quantity or unit_price are excluded from sales totals. These results describe the available dataset and do not establish the reason behind sales changes.
